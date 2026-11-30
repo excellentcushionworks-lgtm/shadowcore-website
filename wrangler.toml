@@ -1,0 +1,27 @@
+# Existing production Worker. Review Cloudflare build settings before merging.
+name = "discord-workspace-api"
+main = "worker.js"
+compatibility_date = "2026-11-27"
+compatibility_flags = []
+workers_dev = true
+keep_vars = true
+
+# Use the existing database, not a new one.
+[[d1_databases]]
+binding = "DB"
+database_name = "shadowcore-platform"
+database_id = "a9d5b69c-9fe1-413d-a98a-cbc2ba4dc2dd"
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+persist = true
+
+[observability.traces]
+enabled = false
+
+# Version URL setting omitted to preserve the existing setting.
+# Keep all secret values in Cloudflare, not this repository.
