@@ -4,6 +4,7 @@ main = "worker.js"
 compatibility_date = "2026-11-27"
 compatibility_flags = []
 workers_dev = true
+preview_urls = false
 keep_vars = true
 
 # Use the existing database, not a new one.
@@ -23,5 +24,5 @@ persist = true
 [observability.traces]
 enabled = false
 
-# Version URL setting omitted to preserve the existing setting.
+# Keep additional version URLs disabled for this private project; verify before deployment.
 # Keep all secret values in Cloudflare, not this repository.
