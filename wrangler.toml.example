@@ -1,0 +1,16 @@
+# Draft only: do not deploy until Domains & Routes and database ID are verified.
+# Rename to wrangler.toml only after completing the production review.
+name = "discord-workspace-api"
+main = "worker.js"
+compatibility_date = "2026-11-27"
+compatibility_flags = []
+keep_vars = true
+
+# Production D1 database (existing; do not create or migrate).
+[[d1_databases]]
+binding = "DB"
+database_name = "shadowcore-platform"
+database_id = "a9d5b69c-9fe1-413d-a98a-cbc2ba4dc2dd"
+
+# Pending verification: workers_dev, preview URLs, custom domains/routes,
+# and any additional production settings. No credential values in this file.
