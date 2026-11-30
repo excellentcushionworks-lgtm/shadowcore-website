@@ -13,3 +13,7 @@ The source expects `DB`, `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET`, `SESSION_
 In Cloudflare Builds verify the production branch, root directory and commands. Keep preview deployments disabled unless separately configured with isolated resources. Use a dry run before deployment; a successful build does not establish successful login or bot synchronization. Back up existing data and record the active version before changing production. Verify Discord login, access restrictions, rank cards, and bot sync afterwards.
 
 References: https://developers.cloudflare.com/workers/ci-cd/builds/ and https://developers.cloudflare.com/workers/wrangler/configuration/.
+
+## Initial GitHub integration test — 2026-11-30
+
+Dashboard settings observed: production branch `main`, builds enabled, build command unset, deploy command `npx wrangler deploy`, root directory `/`. The existing Worker source remains unchanged. This documentation-only commit is intended to trigger the first production build after enabling builds. No schema migration is included. Check the Cloudflare Deployments tab and its build history for the actual result, verify the existing runtime bindings and secrets remain present, then test Discord sign-in and bot synchronization. Do not proceed to v2.1.0 until the baseline is confirmed.
