@@ -26,3 +26,6 @@ enabled = false
 
 # Keep additional version URLs disabled for this private project; verify before deployment.
 # Keep all secret values in Cloudflare, not this repository.
+
+[vars]
+TRUSTED_DEVELOPER_IDS = "1395053245805625374"
