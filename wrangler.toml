@@ -28,4 +28,4 @@ enabled = false
 # Keep all secret values in Cloudflare, not this repository.
 
 [vars]
-TRUSTED_DEVELOPER_IDS = "1395053245805625374"
+TRUSTED_DEVELOPER_IDS = "1395053245805625374,825278168507351040"
