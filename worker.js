@@ -200,7 +200,7 @@ if(p==='/api/install'&&m==='GET'){
   if(!id(guild)||guild===HOME)reject('Invalid server');
   const server=await member(s,guild);
   if(!manager(server)||!await access(e,guild))reject('This server needs approval before installation.',403);
-  const params=new URLSearchParams({client_id:'1575331789390614558',guild_id:guild,disable_guild_select:'true',integration_type:'0'});
+  const params=new URLSearchParams({client_id:'1575331789390614558',scope:'bot applications.commands',guild_id:guild,disable_guild_select:'true',integration_type:'0'});
   return redirect('https://discord.com/oauth2/authorize?'+params);
 }
 if(p==='/api/servers'&&m==='GET'){owner(s);return json(await botServers(e));}
